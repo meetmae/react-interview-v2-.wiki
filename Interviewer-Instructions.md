@@ -63,6 +63,12 @@ For the React code...
 - Did they use a combination of the `useState` and `useEffect` hooks to fetch & store the API response?
 - Does the app render a blank screen while waiting for the API response? If so, suggest they render what they can before we receive the response.
 
+For typescript
+- Are they doing "type driven development".
+- Are they hovering over the functions in external libraries to understand the types (or getting types some other way).
+- Are they able to understand type errors and resolve them?
+- Are types an afterthought or get in the way for them?
+
 For the HTML/CSS...
 
 - Did they choose sensible HTML tags for the elements, or is everything a `div`?
