@@ -24,9 +24,11 @@ If you run into any problems, please reach out to Anna.
 
 ## Logistics
 
-The interview itself is conducted using the candidate's local environment. Instruct the candidate to clone this repo and run the start commands.
+The interview itself is conducted using codesandbox.io. The repo has setup instructions and you can work with the candidate to create a sandbox account and fork the repo: https://codesandbox.io/p/github/meetmae/react-interview-v2-/main (click link and press fork button).
 
 At the start of the interview, join the Zoom and ask the candidates to share their screen.
+
+Please take notes with the intention that other team members can use them to evaluate the candidate.
 
 ## Instructions for Candidates
 
